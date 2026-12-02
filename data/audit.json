@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-01T11:33:10.582Z",
-  "snapshotUpdated": "2026-12-01T11:33:10.340Z",
+  "ranAt": "2026-12-02T18:05:52.813Z",
+  "snapshotUpdated": "2026-12-02T18:05:52.614Z",
   "companies": 500,
   "deep": {
     "present": 500,
@@ -78,13 +78,12 @@
     {
       "level": "warn",
       "code": "earnings-missing",
-      "msg": "3 companies have no earnings.",
+      "msg": "2 companies have no earnings.",
       "tickers": [
-        "DLTR",
         "EQR",
         "PSKY"
       ],
-      "count": 3
+      "count": 2
     },
     {
       "level": "warn",
@@ -152,12 +151,14 @@
     {
       "level": "warn",
       "code": "earnings-far",
-      "msg": "11 companies show a next report more than 100 days out; they report quarterly.",
+      "msg": "13 companies show a next report more than 100 days out; they report quarterly.",
       "tickers": [
         "AFL 2027-04-27",
         "BKR 2027-04-21",
         "GLW 2027-04-26",
+        "DLTR 2027-05-26",
         "SATS 2027-03-17",
+        "FDX 2027-03-17",
         "GS 2027-04-12",
         "HD 2027-05-17",
         "LOW 2027-05-18",
@@ -166,7 +167,7 @@
         "TDY 2027-04-19",
         "WSM 2027-05-19"
       ],
-      "count": 11
+      "count": 13
     },
     {
       "level": "warn",
