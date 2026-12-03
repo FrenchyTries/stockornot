@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-02T18:05:52.813Z",
-  "snapshotUpdated": "2026-12-02T18:05:52.614Z",
+  "ranAt": "2026-12-03T22:15:38.200Z",
+  "snapshotUpdated": "2026-12-03T22:15:37.971Z",
   "companies": 500,
   "deep": {
     "present": 500,
@@ -9,6 +9,15 @@
   },
   "verdict": "published with warnings",
   "findings": [
+    {
+      "level": "warn",
+      "code": "range-inconsistent",
+      "msg": "1 companies have a 52-week range that disagrees with the price.",
+      "tickers": [
+        "BIIB"
+      ],
+      "count": 1
+    },
     {
       "level": "warn",
       "code": "margin-out-of-range",
@@ -151,23 +160,26 @@
     {
       "level": "warn",
       "code": "earnings-far",
-      "msg": "13 companies show a next report more than 100 days out; they report quarterly.",
+      "msg": "16 companies show a next report more than 100 days out; they report quarterly.",
       "tickers": [
         "AFL 2027-04-27",
         "BKR 2027-04-21",
         "GLW 2027-04-26",
+        "DG 2027-05-31",
         "DLTR 2027-05-26",
         "SATS 2027-03-17",
         "FDX 2027-03-17",
         "GS 2027-04-12",
         "HD 2027-05-17",
+        "KR 2027-06-16",
         "LOW 2027-05-18",
         "RTX 2027-04-19",
         "ROST 2027-05-19",
         "TDY 2027-04-19",
+        "ULTA 2027-05-31",
         "WSM 2027-05-19"
       ],
-      "count": 13
+      "count": 16
     },
     {
       "level": "warn",
