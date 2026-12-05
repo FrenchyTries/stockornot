@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-04T11:36:08.696Z",
-  "snapshotUpdated": "2026-12-04T11:36:08.553Z",
+  "ranAt": "2026-12-05T04:11:15.224Z",
+  "snapshotUpdated": "2026-12-05T04:11:15.072Z",
   "companies": 500,
   "deep": {
     "present": 500,
@@ -9,15 +9,6 @@
   },
   "verdict": "published with warnings",
   "findings": [
-    {
-      "level": "warn",
-      "code": "range-inconsistent",
-      "msg": "1 companies have a 52-week range that disagrees with the price.",
-      "tickers": [
-        "BIIB"
-      ],
-      "count": 1
-    },
     {
       "level": "warn",
       "code": "margin-out-of-range",
