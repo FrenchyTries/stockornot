@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-15T16:48:00.574Z",
-  "snapshotUpdated": "2026-12-15T16:48:00.405Z",
+  "ranAt": "2026-12-16T10:29:18.472Z",
+  "snapshotUpdated": "2026-12-16T10:29:18.268Z",
   "companies": 500,
   "deep": {
     "present": 500,
@@ -9,6 +9,15 @@
   },
   "verdict": "published with warnings",
   "findings": [
+    {
+      "level": "warn",
+      "code": "range-inconsistent",
+      "msg": "1 companies have a 52-week range that disagrees with the price.",
+      "tickers": [
+        "SATS"
+      ],
+      "count": 1
+    },
     {
       "level": "warn",
       "code": "margin-out-of-range",
