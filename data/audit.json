@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-17T03:02:53.908Z",
-  "snapshotUpdated": "2026-12-17T03:02:53.644Z",
+  "ranAt": "2026-12-18T02:03:57.745Z",
+  "snapshotUpdated": "2026-12-18T02:03:57.509Z",
   "companies": 500,
   "deep": {
     "present": 500,
@@ -151,13 +151,15 @@
     {
       "level": "warn",
       "code": "earnings-far",
-      "msg": "16 companies show a next report more than 100 days out; they report quarterly.",
+      "msg": "18 companies show a next report more than 100 days out; they report quarterly.",
       "tickers": [
         "AFL 2027-04-27",
         "BKR 2027-04-21",
+        "CAG 2027-03-30",
         "GLW 2027-04-26",
         "DG 2027-05-31",
         "DLTR 2027-05-26",
+        "FDS 2027-03-29",
         "GS 2027-04-12",
         "HD 2027-05-17",
         "KR 2027-06-16",
@@ -170,7 +172,7 @@
         "ULTA 2027-05-31",
         "WSM 2027-05-19"
       ],
-      "count": 16
+      "count": 18
     },
     {
       "level": "warn",
