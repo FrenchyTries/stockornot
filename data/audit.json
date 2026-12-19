@@ -1,14 +1,28 @@
 {
-  "ranAt": "2026-12-18T02:03:57.745Z",
-  "snapshotUpdated": "2026-12-18T02:03:57.509Z",
-  "companies": 500,
+  "ranAt": "2026-12-19T02:04:15.824Z",
+  "snapshotUpdated": "2026-12-19T02:04:15.608Z",
+  "companies": 499,
   "deep": {
-    "present": 500,
-    "charts": 500,
-    "analysts": 500
+    "present": 499,
+    "charts": 499,
+    "analysts": 499
   },
   "verdict": "published with warnings",
   "findings": [
+    {
+      "level": "warn",
+      "code": "coverage-dip",
+      "msg": "Company count fell from 500 to 499."
+    },
+    {
+      "level": "warn",
+      "code": "tickers-dropped",
+      "msg": "1 tickers present yesterday are missing today.",
+      "tickers": [
+        "KVUE"
+      ],
+      "count": 1
+    },
     {
       "level": "warn",
       "code": "margin-out-of-range",
@@ -177,13 +191,14 @@
     {
       "level": "warn",
       "code": "skipped",
-      "msg": "3 tickers in data/sp500.json could not be priced and are not in the deck.",
+      "msg": "4 tickers in data/sp500.json could not be priced and are not in the deck.",
       "tickers": [
         "AVB",
         "EA",
+        "KVUE",
         "WBD"
       ],
-      "count": 3
+      "count": 4
     },
     {
       "level": "warn",
